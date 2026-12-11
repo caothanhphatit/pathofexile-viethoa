@@ -16,7 +16,7 @@ type GlobalName =
   | "POE2_PRICES";
 
 const pendingScripts = new Map<string, Promise<unknown>>();
-const passiveTreeDataVersion = "20261124-pob-601768b";
+const passiveTreeDataVersion = "20261211-tree-1_0";
 // Bump these whenever the matching public/data/*.js export is regenerated, or browsers
 // keep serving the cached copy.
 const itemsDataVersion = "20261124-standalone";
